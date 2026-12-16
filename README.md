@@ -1,40 +1,42 @@
 # Hi there, I'm Rawin 👋
 
-### 👨‍💻 IT Technical Specialist | Full-stack Developer
-I am passionate about technology, from hardware troubleshooting to building web applications. Currently, I'm focused on developing **Volkgaard Tech** to provide reliable IT solutions.
+### 🖥️ IT Support | Helpdesk & Network Operations | ERP & Automation
+
+I am an IT Support professional with hands-on experience in end-user troubleshooting, basic network administration, warehouse ERP operations (Microsoft Dynamics NAV/365), and IT task automation. Currently focused on building practical scripts and tools under **Volkgaard Tech** to streamline daily IT operations.
 
 ---
 
-### 🛠 Tech Stack & Skills
-- **Languages:** Python, JavaScript, SQL
-- **Frameworks:** Django, Bootstrap
-- **IT Systems:** Network Support, Hardware Repair, Windows & Linux Administration
-- **Tools:** Git, Docker, PythonAnywhere
+### 🛠️ Core Competencies & Tools
+
+* **IT Support & Systems:** Windows & Linux Administration, Hardware/Software Troubleshooting, Helpdesk Support
+* **Network & ERP:** LAN/Wi-Fi Troubleshooting, Basic Network Configuration, Microsoft Dynamics NAV/365 (Warehouse & Inventory Flow)
+* **Scripting & Automation:** PowerShell, Python, Batchfile, SQL
+* **Web & Dev Tools:** Django, JavaScript, Bootstrap, Git, Docker, PythonAnywhere
+
+<p align="left">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
 ---
 
-### 🚀 Current Projects
-- **Volkgaard Tech:** My IT service and computer repair brand.
-- **E-commerce Platform:** Building scalable web solutions using Django.
+### 🚀 Featured Focus
+
+* **IT Automation Scripts:** PowerShell & Python utilities for system diagnostics, network checks, and repetitive task automation.
+* **Volkgaard Tech:** Technical support, hardware repair, and practical IT solutions.
 
 ---
 
-### 📫 Get in touch
-- **LinkedIn:** [https://www.linkedin.com/in/rawin-ngamlert-7306b523a/]
-- **Portfolio:** [https://rawin.pythonanywhere.com/]
-- **Instagram:** [https://www.instagram.com/volk_rawin/]
+### 📊 Language Breakdown
 
-*"Continuous learning is the key to solving any tech challenge."*
-
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VolkRawinUR&layout=compact&theme=tokyonight)
 
 ---
 
-### 📊 GitHub Stats
-![Rawin's GitHub stats](https://github-readme-stats.vercel.app/api?username=VolkRawinUR&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=VolkRawinUR&layout=compact&theme=radical)
+### 📫 Get in Touch
 
-### 🛠 Tech Stack & Skills
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-%23092e20.svg?style=for-the-badge&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+* **LinkedIn:** [linkedin.com/in/rawin-ngamlert-7306b523a](https://www.linkedin.com/in/rawin-ngamlert-7306b523a/)
+* **Portfolio:** [rawin.pythonanywhere.com](https://rawin.pythonanywhere.com/)
